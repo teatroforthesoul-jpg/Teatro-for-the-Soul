@@ -94,7 +94,6 @@ export interface SiteContent {
   };
   history: {
     kicker: string;
-    title: string;
     paragraphs: string[];
     timelineHeading: string;
     timeline: TimelineEntry[];
@@ -103,7 +102,6 @@ export interface SiteContent {
   leadership: {
     kicker: string;
     title: string;
-    subtitle: string;
     founders: FounderProfile[];
   };
   types: {
@@ -137,8 +135,6 @@ export interface SiteContent {
     phonesLabel: string;
     emailsLabel: string;
     websiteLabel: string;
-    fundingNoteTitle: string;
-    fundingNoteBody: string;
     formTitle: string;
     fields: {
       name: string;
@@ -259,11 +255,10 @@ export const CONTENT: Record<Language, SiteContent> = {
     },
     history: {
       kicker: 'Acto I · Nuestra Historia',
-      title: 'Dos Visiones, Un Mismo Escenario',
       paragraphs: [
         'Teatro for the Soul Inc. es una organización sin fines de lucro 501(c)(3) dedicada a promover el idioma español y la cultura hispanoamericana a través del teatro, la educación y la formación artística. Fundada en 2017 por el escritor y educador puertorriqueño Gabriel Villegas, nació para ofrecer teatro y enseñanza artística en español.',
         'En 2021, Gabriel Villegas se asoció con el actor y director colombiano Wilderman García. Juntos presentaron temporadas de Noches de Teatro en Orlando y fundaron el Conservatorio de Artes Escénicas de Orlando, donde cientos de niños, jóvenes y adultos han recibido formación teatral en su idioma.',
-        'Su trabajo también se ha extendido fuera de Florida, con giras escolares por varios estados de Estados Unidos, programas de teatro corporativo en Bogotá, Colombia, y proyectos en Puerto Rico—donde fundaron la Academia de Cine y Teatro de Puerto Rico y colaboraron con la Universidad de Puerto Rico y el Centro Corazón Azul, dedicado a adultos con autismo.',
+        'Su trabajo también se ha extendido fuera de Florida, con giras escolares por varios estados de Estados Unidos, programas de teatro corporativo en Bogotá, Colombia, y proyectos en Puerto Rico—donde fundaron la Academia de Cine y Teatro de Puerto Rico y colaboraron con la Universidad de Puerto Rico y el Centro Corazón Azul.',
         'Hoy, con sede en Tulsa, Oklahoma, Gabriel Villegas y Wilderman García dirigen los programas de teatro educativo, comunitario y corporativo de la organización.',
       ],
       timelineHeading: 'Nuestra Gira y Trayectoria',
@@ -303,8 +298,6 @@ export const CONTENT: Record<Language, SiteContent> = {
     leadership: {
       kicker: 'Acto II · Dirección y Elenco',
       title: 'Nuestros Cofundadores',
-      subtitle:
-        'Dirección académica, dramaturgia, actuación y dirección escénica.',
       founders: [
         {
           id: 'gabriel-villegas',
@@ -314,11 +307,11 @@ export const CONTENT: Record<Language, SiteContent> = {
           image: IMAGES.gabrielVillegas,
           imageAlt: 'Retrato de Gabriel Villegas, Cofundador, Dramaturgo y Director Académico',
           credentials: [
-            'Doctorado en Educación (UCF) y Maestría en Artes en Español',
+            'Doctorado en Educación (ABD) · UCF y Maestría en Artes en Español',
             'Certificación internacional ATD Master Instructional Designer',
             'Autor de Don Quijote en USA, El Rey del Café y Me casé por papeles',
           ],
-          bio: 'Educador, auditor y escritor puertorriqueño con más de 20 años de experiencia en enseñanza y diseño de programas de aprendizaje. Posee un Doctorado en Educación por la University of Central Florida (UCF) y una Maestría en Artes en Español, además de la certificación ATD Master Instructional Designer. Fue profesor universitario y especialista en capacitación para el Department of Veterans Affairs. Es el autor de las obras originales del repertorio y dirige el diseño de las guías educativas y los talleres para empresas.',
+          bio: 'Educador, auditor y escritor puertorriqueño con más de 20 años de experiencia en enseñanza y diseño de programas de aprendizaje. Posee un Doctorado en Educación (ABD) por la University of Central Florida (UCF) y una Maestría en Artes en Español, además de la certificación ATD Master Instructional Designer. Fue profesor universitario y especialista en capacitación para el Department of Veterans Affairs. Es el autor de las obras originales del repertorio y dirige el diseño de las guías educativas y los talleres para empresas.',
         },
         {
           id: 'wilderman-garcia',
@@ -337,8 +330,8 @@ export const CONTENT: Record<Language, SiteContent> = {
       ],
     },
     types: {
-      kicker: 'Acto III · Áreas de Trabajo',
-      title: 'Programas Teatrales',
+      kicker: 'Acto III',
+      title: 'Teatro Aplicado',
       subtitle:
         'Opciones diseñadas para escuelas, comunidades y empresas.',
       items: [
@@ -409,7 +402,7 @@ export const CONTENT: Record<Language, SiteContent> = {
           categoryKey: 'educational',
           categoryLabel: 'Teatro Educativo',
           title: 'Don Quijote en USA',
-          credits: 'Escrita por Gabriel Villegas • Actuada y dirigida por Wilderman García.',
+          credits: 'Escrita por Gabriel Villegas • Actor: Wilderman García.',
           synopsis:
             'Después de que queman su biblioteca, solo un libro se salva entre las cenizas: La Galatea. Guiado por esas páginas, Don Quijote viaja en el tiempo hasta Estados Unidos con la misión de volver a armarse caballero y desencantar a Dulcinea. En escena, invita al público a participar, eligiendo entre los asistentes a Sancho Panza y a su musa. Así, los estudiantes entienden de manera práctica y dinámica el clásico de Miguel de Cervantes.',
           image: IMAGES.donQuijote,
@@ -426,7 +419,7 @@ export const CONTENT: Record<Language, SiteContent> = {
           categoryKey: 'community',
           categoryLabel: 'Teatro para la Comunidad',
           title: 'El Rey del Café',
-          credits: 'Escrita por Gabriel Villegas • Actuada y dirigida por Wilderman García.',
+          credits: 'Escrita por Gabriel Villegas • Actor: Wilderman García.',
           synopsis:
             'Ambientada en la zona cafetera de Colombia, esta obra cuenta la historia de Gonzalo Serrano, un caficultor dividido entre sus compromisos familiares y su ambición comercial. Gonzalo intenta cumplir la promesa de construirle una casa a su esposa, Rosita, mientras asume los riesgos y sacrificios de llevar su café al mercado internacional. La obra examina el costo de sus decisiones, el valor de la palabra y el trabajo agrícola.',
           image: IMAGES.reyDelCafe,
@@ -443,7 +436,7 @@ export const CONTENT: Record<Language, SiteContent> = {
           categoryKey: 'community',
           categoryLabel: 'Teatro para la Comunidad',
           title: 'Me casé por papeles',
-          credits: 'Escrita por Gabriel Villegas • Actuada y dirigida por Wilderman García.',
+          credits: 'Escrita por Gabriel Villegas • Actor: Wilderman García.',
           synopsis:
             'Este monólogo retrata la experiencia migrante en Estados Unidos a través de Diego, un florista que necesita reunir veinte mil dólares para los quince años de su hija, y Nadia, una actriz que busca abrirse paso en las telenovelas. Ambos acuerdan un matrimonio por conveniencia para lograr sus metas, pero la convivencia y los problemas del sistema ponen a prueba su trato y muestran las consecuencias personales de buscar estabilidad fuera de su país.',
           image: IMAGES.meCasePorPapeles,
@@ -468,9 +461,6 @@ export const CONTENT: Record<Language, SiteContent> = {
       phonesLabel: 'Teléfonos',
       emailsLabel: 'Correos Electrónicos',
       websiteLabel: 'Sitio Web',
-      fundingNoteTitle: 'Fondos para Escuelas',
-      fundingNoteBody:
-        'Enviamos cotizaciones formales con alineación ACTFL para escuelas elegibles a fondos culturales y federales (Títulos I–IV).',
       formTitle: 'Solicitar Información o Cotización',
       fields: {
         name: 'Nombre',
@@ -576,11 +566,10 @@ export const CONTENT: Record<Language, SiteContent> = {
     },
     history: {
       kicker: 'Act I · Our Story',
-      title: 'Two Visions, One Stage',
       paragraphs: [
         'Teatro for the Soul Inc. is a 501(c)(3) nonprofit organization dedicated to promoting the Spanish language and Hispanic American culture through theater, education, and artistic training. Founded in 2017 by Puerto Rican playwright and educator Gabriel Villegas, it began with the goal of offering theater and dramatic training in Spanish.',
         'In 2021, Gabriel Villegas partnered with Colombian actor and director Wilderman García. Together they produced seasons of Noches de Teatro in Orlando and founded the Orlando Conservatory of Performing Arts, where hundreds of children, youth, and adults have trained in Spanish.',
-        'Their work also expanded beyond Florida with school tours across multiple U.S. states, corporate theater programs in Bogotá, Colombia, and projects in Puerto Rico—where they founded the Academy of Film and Theater of Puerto Rico and partnered with the University of Puerto Rico and Centro Corazón Azul for adults with autism.',
+        'Their work also expanded beyond Florida with school tours across multiple U.S. states, corporate theater programs in Bogotá, Colombia, and projects in Puerto Rico—where they founded the Academy of Film and Theater of Puerto Rico and partnered with the University of Puerto Rico and Centro Corazón Azul.',
         'Today, based in Tulsa, Oklahoma, Gabriel Villegas and Wilderman García lead the organization’s educational, community, and corporate theater programs.',
       ],
       timelineHeading: 'Our Journey on Tour',
@@ -619,8 +608,6 @@ export const CONTENT: Record<Language, SiteContent> = {
     leadership: {
       kicker: 'Act II · Direction & Cast',
       title: 'Our Co-Founders',
-      subtitle:
-        'Academic direction, playwriting, acting, and stage direction.',
       founders: [
         {
           id: 'gabriel-villegas',
@@ -630,11 +617,11 @@ export const CONTENT: Record<Language, SiteContent> = {
           image: IMAGES.gabrielVillegas,
           imageAlt: 'Portrait of Gabriel Villegas, Co-Founder, Playwright and Academic Director',
           credentials: [
-            'Doctorate in Education (UCF) & Master of Arts in Spanish',
+            'Doctorate in Education (ABD) · UCF & Master of Arts in Spanish',
             'ATD Master Instructional Designer international certification',
             'Author of Don Quijote en USA, El Rey del Café, and Me casé por papeles',
           ],
-          bio: 'Puerto Rican educator, auditor, and writer with over 20 years of experience in teaching and learning design. He holds a Doctorate in Education from the University of Central Florida (UCF) and a Master of Arts in Spanish, plus the ATD Master Instructional Designer certification. He served as a university Spanish instructor and training specialist for the Department of Veterans Affairs. He writes the original plays in our repertoire and designs our school study guides and corporate workshops.',
+          bio: 'Puerto Rican educator, auditor, and writer with over 20 years of experience in teaching and learning design. He holds a Doctorate in Education (ABD) from the University of Central Florida (UCF) and a Master of Arts in Spanish, plus the ATD Master Instructional Designer certification. He served as a university Spanish instructor and training specialist for the Department of Veterans Affairs. He writes the original plays in our repertoire and designs our school study guides and corporate workshops.',
         },
         {
           id: 'wilderman-garcia',
@@ -653,8 +640,8 @@ export const CONTENT: Record<Language, SiteContent> = {
       ],
     },
     types: {
-      kicker: 'Act III · Areas of Work',
-      title: 'Theater Programs',
+      kicker: 'Act III',
+      title: 'Applied Theater',
       subtitle:
         'Programs built for schools, communities, and organizations.',
       items: [
@@ -725,7 +712,7 @@ export const CONTENT: Record<Language, SiteContent> = {
           categoryKey: 'educational',
           categoryLabel: 'Educational Theater',
           title: 'Don Quijote en USA',
-          credits: 'Written by Gabriel Villegas • Performed and directed by Wilderman García.',
+          credits: 'Written by Gabriel Villegas • Actor: Wilderman García.',
           synopsis:
             'After his library is burned, only one book survives the ashes: La Galatea. Guided by its pages, Don Quixote travels through time to the United States to be knighted again and break the spell on Dulcinea. Live on stage, he invites spectators to take part, casting Sancho Panza and his muse from the audience so students experience Miguel de Cervantes’s classic first-hand.',
           image: IMAGES.donQuijote,
@@ -742,7 +729,7 @@ export const CONTENT: Record<Language, SiteContent> = {
           categoryKey: 'community',
           categoryLabel: 'Community Theater',
           title: 'El Rey del Café',
-          credits: 'Written by Gabriel Villegas • Performed and directed by Wilderman García.',
+          credits: 'Written by Gabriel Villegas • Actor: Wilderman García.',
           synopsis:
             'Set in Colombia’s coffee region, this solo play follows Gonzalo Serrano, a coffee grower torn between family commitments and business ambition. He tries to keep his promise to build a home for his wife, Rosita, while facing the risks and sacrifices of taking his coffee to the international market. The play examines the personal cost of those choices, the weight of one’s word, and rural labor.',
           image: IMAGES.reyDelCafe,
@@ -759,7 +746,7 @@ export const CONTENT: Record<Language, SiteContent> = {
           categoryKey: 'community',
           categoryLabel: 'Community Theater',
           title: 'Me casé por papeles',
-          credits: 'Written by Gabriel Villegas • Performed and directed by Wilderman García.',
+          credits: 'Written by Gabriel Villegas • Actor: Wilderman García.',
           synopsis:
             'This monologue portrays the immigrant experience in the United States through Diego, a florist working to save $20,000 for his daughter’s quinceañera, and Nadia, an actress hoping to break into telenovelas. They enter a marriage of convenience to reach their goals, only for daily life and systemic pressures to test their arrangement and reveal the personal cost of building stability abroad.',
           image: IMAGES.meCasePorPapeles,
@@ -784,9 +771,6 @@ export const CONTENT: Record<Language, SiteContent> = {
       phonesLabel: 'Phone',
       emailsLabel: 'Email',
       websiteLabel: 'Website',
-      fundingNoteTitle: 'School Funding Support',
-      fundingNoteBody:
-        'We provide formal quotes with ACTFL standards documentation for schools using cultural or federal grants (Titles I–IV).',
       formTitle: 'Request Information or Quote',
       fields: {
         name: 'Name',

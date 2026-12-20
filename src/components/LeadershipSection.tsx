@@ -25,9 +25,6 @@ export function LeadershipSection({ content }: LeadershipSectionProps) {
           >
             {content.title}
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-[#0F172A]/75">
-            {content.subtitle}
-          </p>
         </div>
 
         {/* Two Strictly Identical Parallel Spotlight Columns */}

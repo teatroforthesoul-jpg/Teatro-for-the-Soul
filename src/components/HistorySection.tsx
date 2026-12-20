@@ -15,15 +15,9 @@ export function HistorySection({ content }: HistorySectionProps) {
               {content.kicker}
             </p>
           </div>
-          <h2
-            className="mt-3 font-serif text-3xl font-semibold tracking-tight text-[#0F172A] sm:text-4xl"
-            style={{ textWrap: 'balance' }}
-          >
-            {content.title}
-          </h2>
         </div>
 
-        <div className="mt-10 border-t border-[#D4AF37]/40 pt-10 lg:grid lg:grid-cols-12 lg:gap-12">
+        <div className="mt-6 border-t border-[#D4AF37]/40 pt-10 lg:grid lg:grid-cols-12 lg:gap-12">
           {/* Editorial Reading Column */}
           <div className="lg:col-span-7">
             <div className="max-w-prose space-y-6 text-base leading-[1.8] text-[#0F172A]/85">

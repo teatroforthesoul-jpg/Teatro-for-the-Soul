@@ -209,15 +209,6 @@ export function ContactSection({
                   </dd>
                 </div>
               </dl>
-
-              <div className="mt-8 border-t border-slate-200 pt-6">
-                <h4 className="font-serif text-base font-semibold text-[#0F172A]">
-                  {content.fundingNoteTitle}
-                </h4>
-                <p className="mt-2 text-sm leading-relaxed text-[#0F172A]/75">
-                  {content.fundingNoteBody}
-                </p>
-              </div>
             </div>
           </div>
 
