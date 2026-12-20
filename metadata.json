@@ -1,0 +1,6 @@
+{
+  "name": "Teatro for the Soul Inc.",
+  "description": "Organización sin fines de lucro 501(c)(3) dedicada a promover el idioma español, la cultura hispanoamericana y el aprendizaje experiencial a través de las artes escénicas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
