@@ -21,10 +21,10 @@ export function Navbar({
 
   const navItems = [
     { id: 'inicio', label: content.links.inicio },
+    { id: 'repertorio', label: content.links.repertorio },
+    { id: 'tipos', label: content.links.tipos },
     { id: 'historia', label: content.links.historia },
     { id: 'liderazgo', label: content.links.liderazgo },
-    { id: 'tipos', label: content.links.tipos },
-    { id: 'repertorio', label: content.links.repertorio },
     { id: 'contacto', label: content.links.contacto },
   ];
 

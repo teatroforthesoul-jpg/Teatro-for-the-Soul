@@ -15,10 +15,10 @@ export function Footer({
 }: FooterProps) {
   const links = [
     { id: 'inicio', label: navLinks.inicio },
+    { id: 'repertorio', label: navLinks.repertorio },
+    { id: 'tipos', label: navLinks.tipos },
     { id: 'historia', label: navLinks.historia },
     { id: 'liderazgo', label: navLinks.liderazgo },
-    { id: 'tipos', label: navLinks.tipos },
-    { id: 'repertorio', label: navLinks.repertorio },
     { id: 'contacto', label: navLinks.contacto },
   ];
 

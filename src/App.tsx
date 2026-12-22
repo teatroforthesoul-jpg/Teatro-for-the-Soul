@@ -62,21 +62,21 @@ export default function App() {
           onExploreRepertoire={handleExploreRepertoire}
         />
 
-        <HistorySection content={t.history} />
-
-        <LeadershipSection content={t.leadership} />
-
-        <TheaterTypesSection
-          content={t.types}
-          onBookPillar={handleBookWithInterest}
-        />
-
         <RepertoireSection
           content={t.repertoire}
           activeCategory={activeCategory}
           onCategoryChange={setActiveCategory}
           onBookPlay={handleBookWithInterest}
         />
+
+        <TheaterTypesSection
+          content={t.types}
+          onBookPillar={handleBookWithInterest}
+        />
+
+        <HistorySection content={t.history} />
+
+        <LeadershipSection content={t.leadership} />
 
         <ContactSection
           content={t.contact}

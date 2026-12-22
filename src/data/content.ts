@@ -254,7 +254,7 @@ export const CONTENT: Record<Language, SiteContent> = {
       ],
     },
     history: {
-      kicker: 'Acto I · Nuestra Historia',
+      kicker: 'Acto III · Nuestra Historia',
       paragraphs: [
         'Teatro for the Soul Inc. es una organización sin fines de lucro 501(c)(3) dedicada a promover el idioma español y la cultura hispanoamericana a través del teatro, la educación y la formación artística. Fundada en 2017 por el escritor y educador puertorriqueño Gabriel Villegas, nació para ofrecer teatro y enseñanza artística en español.',
         'En 2021, Gabriel Villegas se asoció con el actor y director colombiano Wilderman García. Juntos presentaron temporadas de Noches de Teatro en Orlando y fundaron el Conservatorio de Artes Escénicas de Orlando, donde cientos de niños, jóvenes y adultos han recibido formación teatral en su idioma.',
@@ -296,7 +296,7 @@ export const CONTENT: Record<Language, SiteContent> = {
         'Un escenario vivo donde el idioma español une historias, aulas y comunidades.',
     },
     leadership: {
-      kicker: 'Acto II · Dirección y Elenco',
+      kicker: 'Acto IV · Dirección y Elenco',
       title: 'Nuestros Cofundadores',
       founders: [
         {
@@ -330,7 +330,7 @@ export const CONTENT: Record<Language, SiteContent> = {
       ],
     },
     types: {
-      kicker: 'Acto III',
+      kicker: 'Acto II',
       title: 'Teatro Aplicado',
       subtitle:
         'Opciones diseñadas para escuelas, comunidades y empresas.',
@@ -339,12 +339,12 @@ export const CONTENT: Record<Language, SiteContent> = {
           index: '01',
           id: 'educativo',
           title: 'Teatro Educativo',
-          subtitle: 'Escuelas y Universidades · Estándares ACTFL',
+          subtitle: 'Escuelas y Universidades',
           description:
-            'Funciones interactivas en español que llevamos directamente a su escuela o universidad, sin costos de transporte. Cumplen con los estándares ACTFL, incluyen guías para antes y después de la obra y charlas con los estudiantes. Elegibles para fondos culturales y federales (Títulos I–IV).',
+            'Funciones interactivas en español que llevamos directamente a su escuela o universidad, sin costos de transporte. Incluyen guías para antes y después de la obra y charlas con los estudiantes. Elegibles para fondos culturales y federales (Títulos I–IV).',
           highlights: [
             'Vamos directo a su escuela sin costo de transporte',
-            'Alineado a estándares ACTFL (elegible para Títulos I–IV)',
+            'Elegible para fondos culturales y federales (Títulos I–IV)',
             'Guías de estudio y diálogo abierto con los alumnos',
           ],
           interestOption: 'educativo_quijote',
@@ -383,7 +383,7 @@ export const CONTENT: Record<Language, SiteContent> = {
       ],
     },
     repertoire: {
-      kicker: 'Acto IV · En Cartelera',
+      kicker: 'Acto I · En Cartelera',
       title: 'Nuestras Obras en Escena',
       subtitle:
         'Tres obras originales escritas por Gabriel Villegas e interpretadas por Wilderman García.',
@@ -409,7 +409,7 @@ export const CONTENT: Record<Language, SiteContent> = {
           imageAlt: 'Escena de Don Quijote en USA con libro antiguo bajo luz dorada teatral',
           stagingDetails: {
             format: 'Obra unipersonal interactiva + charla',
-            language: 'Español (con guía didáctica ACTFL)',
+            language: 'Español (con guía didáctica)',
             audience: 'Escuelas intermedias, secundarias y universidades',
           },
           interestOption: 'educativo_quijote',
@@ -565,7 +565,7 @@ export const CONTENT: Record<Language, SiteContent> = {
       ],
     },
     history: {
-      kicker: 'Act I · Our Story',
+      kicker: 'Act III · Our Story',
       paragraphs: [
         'Teatro for the Soul Inc. is a 501(c)(3) nonprofit organization dedicated to promoting the Spanish language and Hispanic American culture through theater, education, and artistic training. Founded in 2017 by Puerto Rican playwright and educator Gabriel Villegas, it began with the goal of offering theater and dramatic training in Spanish.',
         'In 2021, Gabriel Villegas partnered with Colombian actor and director Wilderman García. Together they produced seasons of Noches de Teatro in Orlando and founded the Orlando Conservatory of Performing Arts, where hundreds of children, youth, and adults have trained in Spanish.',
@@ -606,7 +606,7 @@ export const CONTENT: Record<Language, SiteContent> = {
       pullQuote: '',
     },
     leadership: {
-      kicker: 'Act II · Direction & Cast',
+      kicker: 'Act IV · Direction & Cast',
       title: 'Our Co-Founders',
       founders: [
         {
@@ -640,7 +640,7 @@ export const CONTENT: Record<Language, SiteContent> = {
       ],
     },
     types: {
-      kicker: 'Act III',
+      kicker: 'Act II',
       title: 'Applied Theater',
       subtitle:
         'Programs built for schools, communities, and organizations.',
@@ -649,12 +649,12 @@ export const CONTENT: Record<Language, SiteContent> = {
           index: '01',
           id: 'educativo',
           title: 'Educational Theater',
-          subtitle: 'Schools & Universities · ACTFL Standards',
+          subtitle: 'Schools & Universities',
           description:
-            'Interactive Spanish performances brought right to your school or university—saving bus and travel costs. Aligned with ACTFL standards, with pre/post study guides and student Q&As. Eligible for cultural and federal grants (Titles I–IV).',
+            'Interactive Spanish performances brought right to your school or university—saving bus and travel costs. Includes pre/post study guides and student Q&As. Eligible for cultural and federal grants (Titles I–IV).',
           highlights: [
             'We come to your campus with zero travel costs',
-            'Aligned with ACTFL standards (Title I–IV eligible)',
+            'Eligible for cultural and federal grants (Titles I–IV)',
             'Study guides and open talkbacks with students',
           ],
           interestOption: 'educativo_quijote',
@@ -693,7 +693,7 @@ export const CONTENT: Record<Language, SiteContent> = {
       ],
     },
     repertoire: {
-      kicker: 'Act IV · Now Playing',
+      kicker: 'Act I · Now Playing',
       title: 'Our Stage Playbill',
       subtitle:
         'Three original plays written by Gabriel Villegas and performed by Wilderman García.',
@@ -719,7 +719,7 @@ export const CONTENT: Record<Language, SiteContent> = {
           imageAlt: 'Scene from Don Quijote en USA featuring an antique book under warm theatrical light',
           stagingDetails: {
             format: 'Interactive solo show + talkback',
-            language: 'Spanish (with ACTFL study guide)',
+            language: 'Spanish (with study guide)',
             audience: 'Middle schools, high schools, and universities',
           },
           interestOption: 'educativo_quijote',
